@@ -390,7 +390,7 @@ framework layer to call into.
 - [ ] Velocity and state flags read from the game
 - [ ] Launcher builds for Linux, an installer, automatic updates
 - [ ] Delta-compressed snapshots
-- [ ] UDP transport ([#6](https://github.com/CodingRule/SixM/issues/6))
+- [ ] UDP transport ([#6](https://github.com/CodingRule/SixM/issues/6)). Design: [docs/transport.md](docs/transport.md)
 - [ ] Entity ownership and vehicles
 - [ ] Server-authoritative validation
 - [ ] State bags
