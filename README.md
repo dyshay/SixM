@@ -77,7 +77,8 @@ list are at <https://codingrule.github.io/SixM/>.
 | ✅ | Standalone executables | Native `sixm-server` and `sixm-client` binaries for Windows and Linux (about 4 MB and 2 MB on Windows). The Linux build is built in CI and has not been run on a real host yet |
 | ❌ | In-game client | Not started. SixM needs its own host inside the game (loader, script thread, native calls); it does not use other projects' hooks. Nothing shows other players in the world |
 | ❌ | UDP transport | Transport is WebSocket over TCP for now |
-| ❌ | Entity ownership, vehicles, state bags | Only player state is synced |
+| 🧪 | Entity ownership and vehicles | Server scripts make vehicles; one player at a time simulates each, and players take seats. Tested with headless clients, **not in the game**. See [docs/vehicles.md](docs/vehicles.md) |
+| ❌ | State bags | Only player and vehicle state is synced |
 | ❌ | Server-authoritative validation | Client-reported state is sanity-checked, not validated against game rules |
 | ❌ | UI layer, permissions, hot-reload | See the [roadmap](#roadmap) |
 
