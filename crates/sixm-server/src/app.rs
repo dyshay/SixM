@@ -132,6 +132,9 @@ impl App {
                 if let Some(v) = s.entity_reach {
                     server_options.entity_reach = v;
                 }
+                if let Some(v) = s.udp {
+                    server_options.udp = v;
+                }
                 if let Some(v) = s.trusted_proxies {
                     server_options.trusted_proxies = v;
                 }
